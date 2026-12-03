@@ -1,4 +1,4 @@
-# Decentralised UAV Swarm with MARL (`SEM3_MAINEL_PLSWORK`)
+# Decentralised UAV Swarm with MARL
 
 ROS 2 Humble / Gazebo Harmonic / PX4 SITL workspace for a 10-drone decentralised UAV swarm (Contract v2 `swarm-coop-enu-v2`), Pure-PyTorch MAPPO training stack (`marl_training/`), read-only simulation diagnostics MCP bridge (`tools/sim_diagnostics_mcp/`), and a standalone interactive Gazebo visual research demonstration (`demos/visual_demo/`).
 
